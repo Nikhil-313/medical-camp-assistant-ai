@@ -1,30 +1,42 @@
-#  AI Assistant for Medical Camp Appointments & Telugu Heritage Preservation
+# 🌿 MediRepo-Medical Camp Assistant & Telugu Heritage Preservation  
 
-## 📖 Project Overview
-This project is an **AI-powered assistant** designed for medical camps.  
-It solves two major problems:
-1. **Healthcare efficiency** → Automates patient appointment booking, reduces queues, and manages schedules.  
-2. **Cultural preservation** → Collects and preserves **Telugu culture and heritage** (language, proverbs, traditions, stories) during patient interactions.  
+An **AI-powered assistant** designed for **medical camps** that not only makes healthcare efficient but also **preserves Telugu culture and heritage** during patient interactions.  
 
 ---
 
-## 🚀 Features
-- **Appointment Booking**: Patients can register online or at the camp.
-- **Status Check**: Retrieve appointment details with ID or phone number.
-- **Telugu-first Interface**: Supports Telugu text input (future: speech).
-- **Cultural Data Collection**: Patients can share:
-  - Native place / dialect  
-  - Local proverbs, folk stories, or customs  
-  - Festivals they celebrate  
-- **Archive Creation**: Builds a digital repository of Telugu cultural wisdom.
+## 📖 Project Overview  
+
+This project solves two major problems:  
+
+1. **Healthcare Efficiency** → Automates patient appointment booking, reduces queues, and manages schedules.  
+2. **Cultural Preservation** → Collects Telugu culture and heritage (native places, proverbs, traditions, stories) alongside medical data, creating a digital archive.  
 
 ---
 
-## 🛠️ Tech Stack
-- **Frontend**: Streamlit (Python-based UI)
-- **Backend**: Corpus Backend - FastAPI
-- **AI**: Gemini API
+## ✨ Features  
+
+- 📝 **Appointment Booking** → Patients register with details like name, age, gender, phone, symptoms, date, and time slot.  
+- 🔍 **Check Appointment Status** → Retrieve details by ID or phone number.  
+- 🌸 **Telugu Heritage Section** → Collects native place, dialect, festivals, and proverbs/stories.  
+- 📂 **Data Storage** → Saves all data into `appointments.csv`.  
+- 🎨 **Vibrant UI** → Engaging Streamlit interface with hover effects, icons, and animations.  
 
 ---
 
-## 📂 Project Structure
+## 🛠️ Tech Stack  
+
+| Category   | Tech Used |
+|------------|-----------|
+| **Frontend** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+| **Backend**  | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+| **Database/Storage** | ![CSV](https://img.shields.io/badge/CSV-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) |
+| **Future AI Integration** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white) |
+
+---
+
+## 🚀 Installation & Usage  
+
+1. **Clone this repository**  
+   ```bash
+   git clone https://github.com/your-username/medical-camp-assistant.git
+   cd medical-camp-assistant
