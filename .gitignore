@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+*.env
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# CSV / temporary data
+*.csv
+
+# Logs
+*.log
+
+# Python package manager
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
