@@ -238,7 +238,7 @@ Licensed under **GNU Affero General Public License v3.0** - See [LICENSE](LICENS
 
 **Nikhil Akkenapally**
 - Email: akkenapallynikhil313@gmail.com
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@Nikhil-313](https://github.com/Nikhil-313)
 
 ---
 
